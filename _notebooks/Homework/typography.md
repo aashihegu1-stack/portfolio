@@ -277,45 +277,19 @@ height="400px"
 
 ```html
 %%html
-<!-- UI_RUNNER: Typography Homework Base -->
-<style>
-.title-font {
-  font-size: 32px;
-  font-weight: bold;
-  line-height: 1.6;
-  font-family: 'Helvetica', sans-serif;
-}
-.section-font {
-  font-size: 24px;
-  line-height: 1.6;
-  font-weight: bold;
-  font-family: 'Helvetica', sans-serif;
-}
-.body-text {
-  font-size: 16px;
-  line-height: 1.6;
-  font-family: 'Helvetica', sans-serif;
-}
-.very-important {
-  font-size: 16px;
-  font-weight: bold;
-  line-height: 1.6;
-  font-family: 'Helvetica', sans-serif;
-}
-.list-item {
-  font-size: 16px;
-  line-height: 1.6;
-  font-family: 'Helvetica', sans-serif;
-}
-</style>
-<div class="title-font">How to Pat a Cat</div>
-<div class="section-font">Have you ever wanted to...</div>
-<div class="body-text">pat a cat? Well good for you we will give step by step instructions on how to pat a cat!</div>
-<div class="body-text"><span class="very-important">How to pat a cat:</span></div>
-<div class="list-item">1. put out your hand</div>
-<div class="list-item">2. touch the cat</div>
-<div class="list-item">3. move your hand back and forth</div>
-<div class="section-font">Congrats! You pat a cat :D</div>
+<!-- UI_RUNNER: Typography Homework -->
+<div class="ocs_card">
+  <h2 class="ocs_section-title">How to Pat a Cat</h2>
+  <h3>Have you ever wanted to...</h3>
+  <p class="ocs_text">pat a cat? Well good for you, we will give step by step instructions on how to pat a cat!</p>
+  <p class="ocs_text"><strong>How to pat a cat:</strong></p>
+  <ol>
+    <li>put out your hand</li>
+    <li>touch the cat</li>
+    <li>move your hand back and forth</li>
+  </ol>
+  <h3 class="ocs_section-title">Congrats! You pat a cat :D</h3>
+</div>
 ```
 
 ---
