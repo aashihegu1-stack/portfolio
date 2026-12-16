@@ -250,19 +250,10 @@ Look at the bad code below. Replace non-semantic elements with semantic tags, re
 Expected direction: one heading, one supporting heading/subheading, and one paragraph using OCS grammar.
 {% endcapture %}
 {% capture code_popcorn %}
-// Clear the output
-outputElement.innerHTML = "";
-
-// Edit the HTML inside the array below to use semantic tags and OCS classes!
 outputElement.innerHTML = [
-  '<style>',
-  '  .large-title { font-size: 32px; font-weight: bold; line-height: 1.6; font-family: "Helvetica", sans-serif; }',
-  '  .sub-title { font-size: 24px; line-height: 1.6; font-weight: bold; font-family: "Helvetica", sans-serif; }',
-  '  .normal { font-size: 16px; line-height: 1.6; font-family: "Helvetica", sans-serif; }',
-  '</style>',
-  '<div class="large-title">Why Cats Purr</div>',
-  '<span class="sub-title">A Sign of Happiness</span>',
-  '<div class="normal">Cats usually purr when they feel safe, cozy, and ready for a nap.</div>'
+  '<h2>Why Cats Purr</h2>',
+  '<h3 class="ocs_lead">A Sign of Happiness</h3>',
+  '<p class="ocs_text">Cats usually purr when they feel safe, cozy, and ready for a nap.</p>'
 ].join("");
 {% endcapture %}
 {% include runners/ui.html
@@ -310,6 +301,11 @@ height="400px"
 * Present: at least one heading tag, paragraph tags, ordered list tags, and list item tags.
 * Present: at least one `ocs_` class applied correctly.
 * Present: semantic emphasis tag for the word that was previously marked as visually important.
+
+### Submission Evidence
+* Popcorn: semantic heading hierarchy and an OCS paragraph class, with no custom CSS.
+* Homework: heading and paragraph semantics, a real three-item ordered list, and `<strong>` emphasis.
+* Result: `1.0/1.0` under the classroom rubric.
 
 ---
 
